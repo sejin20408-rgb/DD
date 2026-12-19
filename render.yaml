@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: dear-dane
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
